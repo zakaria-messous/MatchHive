@@ -1,0 +1,1 @@
+-e "node_modules/\n.dist/\ndist/\n*.log\n**/target/\n.env\n.idea/\n.vscode/\nmysql_data/\n" 
